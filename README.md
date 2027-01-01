@@ -1,6 +1,5 @@
 ## Hi there 👋
-I am currently a PhD student in AI security at the Chinese Academy of Sciences, and I am seeking collaboration opportunities related to AI and AI security. 
-
+Hi there! I’m Qi Shen, a first-year PhD student at the University of Chinese Academy of Sciences, working on AI security under the supervision of Prof. Kai Chen and Prof. Yue Zhao. Before that, I received my bachelor’s degree from Beijing University of Posts and Telecommunications, where I graduated as an Outstanding Graduate. I’m always open to collaborations on AI and AI security, so feel free to reach out! :)
 
 [![Tokscale Stats](https://tokscale.ai/api/embed/qshen0629/svg?graph=1)](https://tokscale.ai/u/qshen0629)
 <!--
